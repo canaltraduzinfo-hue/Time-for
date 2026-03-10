@@ -1,0 +1,32 @@
+[
+  {
+    "id": "root",
+    "name": "Root Energy",
+    "hz": 396,
+    "description": "Release fear and grounding."
+  },
+  {
+    "id": "creative",
+    "name": "Creative Flow",
+    "hz": 417,
+    "description": "Stimulates creativity and change."
+  },
+  {
+    "id": "power",
+    "name": "Inner Power",
+    "hz": 528,
+    "description": "Transformation and healing."
+  },
+  {
+    "id": "heart",
+    "name": "Heart Balance",
+    "hz": 639,
+    "description": "Harmony in relationships."
+  },
+  {
+    "id": "clarity",
+    "name": "Clarity Mind",
+    "hz": 741,
+    "description": "Mental clarity and intuition."
+  }
+]

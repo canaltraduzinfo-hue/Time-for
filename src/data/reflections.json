@@ -1,0 +1,17 @@
+[
+  {
+    "id": "1",
+    "question": "What is one thing you learned today?",
+    "category": "Growth"
+  },
+  {
+    "id": "2",
+    "question": "What are you grateful for right now?",
+    "category": "Gratitude"
+  },
+  {
+    "id": "3",
+    "question": "How did you overcome a challenge today?",
+    "category": "Resilience"
+  }
+]
